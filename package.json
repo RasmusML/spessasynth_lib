@@ -7,7 +7,6 @@
     "module": "dist/index.js",
     "types": "dist/index.d.ts",
     "scripts": {
-        "build": "npm run check && npm run build:fast",
         "build:fast": "npm run build:npm && npm run build:pages",
         "build:npm": "tsx build_scripts/build_npm.ts",
         "build:pages": "tsx build_scripts/build_pages.ts",
@@ -20,8 +19,6 @@
         "format": "prettier . --write --list-different",
         "format:check": "prettier --check .",
         "lint": "eslint",
-        "prepack": "npm run build:npm",
-        "prepare": "husky",
         "prepublishOnly": "tsx build_scripts/check_publish.ts && npm run build"
     },
     "repository": {
@@ -94,6 +91,6 @@
         "esbuild@0.28.2": true
     },
     "dependencies": {
-        "spessasynth_core": "github:RasmusML/spessasynth_core#bda4b1b227b5f4d81d0263a691abf3bd9abe69dc"
+        "spessasynth_core": "github:RasmusML/spessasynth_core#0cc42396331bea503fff812e887038d0f6531b75"
     }
 }
