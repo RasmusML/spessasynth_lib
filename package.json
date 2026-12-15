@@ -91,6 +91,6 @@
         "esbuild@0.28.2": true
     },
     "dependencies": {
-        "spessasynth_core": "github:RasmusML/spessasynth_core#0cc42396331bea503fff812e887038d0f6531b75"
+        "spessasynth_core": "github:RasmusML/spessasynth_core#afbd68f910fd110c534b114c9ce2484639b280a9"
     }
 }
